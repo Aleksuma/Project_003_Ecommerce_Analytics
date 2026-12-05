@@ -1,7 +1,9 @@
 # E-Commerce Sales Analytics
 
 **Project 003 | PostgreSQL · SQL · Power BI · DAX**
+## Power BI Dashboard
 
+![E-Commerce Sales Dashboard](dashboard.png)
 ## Business Context
 
 This project analyzes the sales performance of an online retailer between 1 December 2010 and 9 December 2011. The objective was to turn transaction-level data into an interactive management report that identifies revenue trends, key markets, best-selling products and the financial impact of cancellations.
