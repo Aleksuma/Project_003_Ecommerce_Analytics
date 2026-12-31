@@ -1,5 +1,7 @@
 # E-Commerce Sales Analytics
 
+[Повний опис українською](README_UA.md)
+
 **Project 003 | PostgreSQL · SQL · Power BI · DAX**
 ## Power BI Dashboard
 
